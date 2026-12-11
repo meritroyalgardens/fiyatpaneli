@@ -180,28 +180,28 @@ const MSG = {
     "Standart Fiyatımız: "+x.std,"İndirimli Fiyatımız: "+x.ind,"",
     "Konsept:","* Ultra Her Şey Dahil A ’la Carte","",
     "Rezervasyonunuzu kesinleştirmek için toplam tutarın %30’u kadar ön ödeme gerekmektedir.","Ön ödeme sonrasında rezervasyonunuz adınıza garanti altına alınacaktır.","",
-    "İptal Koşulu:","Giriş tarihine 3 gün kalana kadar yapılan iptallerde ön ödeme iade edilir.","Son 3 gün içinde yapılan iptallerde ön ödeme iade edilmez.","",
+    "Uçak + Transfer şeklinde paket satışımız bulunmamaktadır.","","Gidiş - Dönüş indirimli transfer için İsmail Bey: +90 548 823 2023","","İptal Koşulu:","Giriş tarihine 3 gün kalana kadar yapılan iptallerde ön ödeme iade edilir.","Son 3 gün içinde yapılan iptallerde ön ödeme iade edilmez.","",
     "Belirtilen şartlar size uygunsa eğer rezervasyon işlemlerine devam edebilmemiz adına isim–soy isim bilgilerinizi bizimle paylaşmanızı rica ederiz."],
   en:x=>["Hello 🌿","","Thank you for contacting us about your holiday plans. We would be delighted to assist you.","",
     "📅 Check-in Date: "+x.gir,"📅 Check-out Date: "+x.cik,"🌙 Length of Stay: "+x.sure,"👤 Guests and Rooms:","Room 1 - "+x.kisi,"",
     "Our Standard Price: "+x.std,"Our Discounted Price: "+x.ind,"",
     "Concept:","* Ultra All Inclusive À la Carte","",
     "To confirm your reservation, a prepayment of 30% of the total amount is required.","Once the prepayment is received, your reservation will be guaranteed under your name.","",
-    "Cancellation Policy:","Cancellations made up to 3 days before the check-in date are eligible for a refund of the prepayment.","For cancellations made within the last 3 days, the prepayment is non-refundable.","",
+    "We do not offer flight + transfer package sales.","","For discounted round-trip transfers, please contact Mr. İsmail: +90 548 823 2023","","Cancellation Policy:","Cancellations made up to 3 days before the check-in date are eligible for a refund of the prepayment.","For cancellations made within the last 3 days, the prepayment is non-refundable.","",
     "If these terms suit you, please share your first and last name so that we can proceed with your reservation."],
   ru:x=>["Здравствуйте 🌿","","Благодарим вас за обращение по поводу планирования отпуска. Мы будем рады вам помочь.","",
     "📅 Дата заезда: "+x.gir,"📅 Дата выезда: "+x.cik,"🌙 Продолжительность проживания: "+x.sure,"👤 Количество гостей и номеров:","Номер 1 - "+x.kisi,"",
     "Наша стандартная цена: "+x.std,"Наша цена со скидкой: "+x.ind,"",
     "Концепция:","* Ultra «Всё включено» à la carte","",
     "Для подтверждения бронирования необходима предоплата в размере 30% от общей суммы.","После внесения предоплаты ваше бронирование будет гарантировано на ваше имя.","",
-    "Условия отмены:","При отмене бронирования не позднее чем за 3 дня до даты заезда предоплата возвращается.","При отмене менее чем за 3 дня до заезда предоплата не возвращается.","",
+    "Пакетные предложения «авиабилет + трансфер» мы не предлагаем.","","Для заказа трансфера в обе стороны со скидкой обращайтесь к господину Исмаилу: +90 548 823 2023","","Условия отмены:","При отмене бронирования не позднее чем за 3 дня до даты заезда предоплата возвращается.","При отмене менее чем за 3 дня до заезда предоплата не возвращается.","",
     "Если указанные условия вам подходят, просим сообщить ваши имя и фамилию, чтобы мы могли продолжить оформление бронирования."],
   de:x=>["Hallo 🌿","","vielen Dank, dass Sie sich wegen Ihrer Urlaubsplanung an uns gewandt haben. Wir helfen Ihnen sehr gerne weiter.","",
     "📅 Anreisedatum: "+x.gir,"📅 Abreisedatum: "+x.cik,"🌙 Aufenthaltsdauer: "+x.sure,"👤 Personen und Zimmer:","1. Zimmer - "+x.kisi,"",
     "Unser Standardpreis: "+x.std,"Unser Preis mit Rabatt: "+x.ind,"",
     "Konzept:","* Ultra All Inclusive À la Carte","",
     "Um Ihre Reservierung zu bestätigen, ist eine Anzahlung in Höhe von 30 % des Gesamtbetrags erforderlich.","Nach Eingang der Anzahlung wird Ihre Reservierung auf Ihren Namen garantiert.","",
-    "Stornobedingungen:","Bei Stornierungen bis 3 Tage vor dem Anreisedatum wird die Anzahlung erstattet.","Bei Stornierungen innerhalb der letzten 3 Tage wird die Anzahlung nicht erstattet.","",
+    "Pakete aus Flug und Transfer bieten wir nicht an.","","Für einen vergünstigten Hin- und Rücktransfer wenden Sie sich bitte an Herrn İsmail: +90 548 823 2023","","Stornobedingungen:","Bei Stornierungen bis 3 Tage vor dem Anreisedatum wird die Anzahlung erstattet.","Bei Stornierungen innerhalb der letzten 3 Tage wird die Anzahlung nicht erstattet.","",
     "Sofern Ihnen diese Bedingungen zusagen, bitten wir Sie, uns Ihren Vor- und Nachnamen mitzuteilen, damit wir Ihre Reservierung fortsetzen können."]
 };
 function mesajYaz(){
@@ -302,7 +302,7 @@ $("takvim").addEventListener("click",e=>{
   if(tc) takvimKapat();
 });
 // Otomatik güncelleme: ana ekrandaki uygulama eski sürümde kalmasın
-const SURUM="2026-11-25-1";
+const SURUM="2026-12-11-1";
 async function surumKontrol(){
   try{
     const r=await fetch(location.pathname+"?kontrol="+Date.now(),{cache:"no-store"});
